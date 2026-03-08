@@ -1,0 +1,61 @@
+
+.grid-container {
+    display: grid;
+    grid-template-columns: auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto ;
+    justify-content: center;
+  }
+  img{
+    width:20px;
+    height: 20px;
+    border: 1px solid gray;
+    background-color: beige;  
+    
+}
+body{
+    background-color: #f5f5dc;
+}
+
+.ogtetris{
+    border: 1px solid black;
+}
+.borderless{
+    border: 1px solid #aaaaaa;
+}
+.deafult{
+    border: 1px solid black;
+}
+
+.scoreboard{
+    margin: auto;
+    margin-top: 1px;
+    width: 10%;
+}
+button{
+    width:20px;
+    height: 20px;
+    border: 1px solid transparent;
+    background-color: beige ; 
+    color: transparent;
+    }
+#containerIntro h1,
+#containerIntro p {
+    display: inline;
+    vertical-align: top;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    line-height: 28px;
+    text-align: center;
+}
+.blankSquares{
+    width:20px;
+    height: 20px;
+    border: 1px solid transparent;
+    background-color: beige; 
+}
+
+.asdf{
+    width:20px;
+    height: 20px;
+    border: 1px solid transparent !important;
+    background-color: beige; 
+}

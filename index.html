@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+
+    <title>Tetris</title>
+</head>
+<body>
+
+    <div class="grid-container" id = 'grid'>
+
+        <img class="asdf" src={{clearSquareUrl}}>
+        <button class='asdf'>w</button>
+        <img id="w1" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="w2" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="w3" class={{skinType}} src={{blankSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+
+        <button>a</button>
+        <img id="a0" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="a1" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="a2" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="a3" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="a4" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="a5" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="a6" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="a7" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="a8" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="a9" class={{skinType}} src={{blankSquareUrl}}>
+
+        <img class="asdf" src={{clearSquareUrl}}>
+        <button class='asdf'>1</button>
+        <button class='asdf'>2</button>
+        <button class='asdf'>3</button>
+
+        <img class="asdf" src={{clearSquareUrl}}>
+        <button class='asdf'>x</button>
+        <img id="x1" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="x2" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="x3" class={{skinType}} src={{blankSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+
+
+        <button>b</button>
+        <img id="b0" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="b1" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="b2" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="b3" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="b4" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="b5" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="b6" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="b7" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="b8" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="b9" class={{skinType}} src={{blankSquareUrl}}>
+
+        <button class="asdf">1</button>
+        <img id="11" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="12" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="13" class={{skinType}} src={{blankSquareUrl}}>
+
+        <img class="asdf" src={{clearSquareUrl}}>
+        <button class='asdf'>y</button>
+        <img id="y1" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="y2" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="y3" class={{skinType}} src={{blankSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+
+        <button>c</button>
+        <img id="c0" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="c1" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="c2" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="c3" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="c4" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="c5" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="c6" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="c7" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="c8" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="c9" class={{skinType}} src={{blankSquareUrl}}>
+    
+        <button class="asdf">2</button>
+        <img id="21" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="22" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="23" class={{skinType}} src={{blankSquareUrl}}>
+
+        <img class="asdf" src={{clearSquareUrl}}>
+        <button class='asdf'>z</button>
+        <img id="z1" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="z2" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="z3" class={{skinType}} src={{blankSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+
+        <button>d</button>
+        <img id="d0" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="d1" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="d2" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="d3" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="d4" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="d5" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="d6" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="d7" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="d8" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="d9" class={{skinType}} src={{blankSquareUrl}}>
+
+        <button class="asdf">3</button>
+        <img id="31" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="32" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="33" class={{skinType}} src={{blankSquareUrl}}>
+
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        
+        <button>e</button>
+        <img id="e0" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="e1" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="e2" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="e3" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="e4" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="e5" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="e6" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="e7" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="e8" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="e9" class={{skinType}} src={{blankSquareUrl}}>
+
+        <button class="asdf">4</button>
+        <img id="41" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="42" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="43" class={{skinType}} src={{blankSquareUrl}}>
+
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+
+        <button>f</button>
+        <img id="f0" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="f1" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="f2" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="f3" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="f4" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="f5" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="f6" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="f7" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="f8" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="f9" class={{skinType}} src={{blankSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <button class='asdf'>1</button>
+        <button class='asdf'>2</button>
+        <button class='asdf'>3</button>
+
+
+
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+
+        <button>g</button>
+        <img id="g0" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="g1" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="g2" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="g3" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="g4" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="g5" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="g6" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="g7" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="g8" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="g9" class={{skinType}} src={{blankSquareUrl}}>
+
+        <button class="asdf">5</button>
+        <img id="51" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="52" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="53" class={{skinType}} src={{blankSquareUrl}}>
+
+
+
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+
+        <button>h</button>
+        <img id="h0" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="h1" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="h2" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="h3" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="h4" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="h5" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="h6" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="h7" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="h8" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="h9" class={{skinType}} src={{blankSquareUrl}}>
+
+        <button class="asdf">6</button>
+        <img id="61" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="62" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="63" class={{skinType}} src={{blankSquareUrl}}>
+
+
+
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+
+        <button>i</button>
+        <img id="i0" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="i1" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="i2" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="i3" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="i4" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="i5" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="i6" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="i7" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="i8" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="i9" class={{skinType}} src={{blankSquareUrl}}>
+
+        <button class="asdf">7</button>
+        <img id="71" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="72" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="73" class={{skinType}} src={{blankSquareUrl}}>
+
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+
+
+        <button>j</button>
+        <img id="j0" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="j1" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="j2" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="j3" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="j4" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="j5" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="j6" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="j7" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="j8" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="j9" class={{skinType}} src={{blankSquareUrl}}>
+
+        <button class="asdf">8</button>
+        <img id="81" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="82" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="83" class={{skinType}} src={{blankSquareUrl}}>
+
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+
+        <button>k</button>
+        <img id="k0" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="k1" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="k2" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="k3" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="k4" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="k5" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="k6" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="k7" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="k8" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="k9" class={{skinType}} src={{blankSquareUrl}}>
+
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+
+        <button>l</button>
+        <img id="l0" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="l1" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="l2" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="l3" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="l4" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="l5" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="l6" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="l7" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="l8" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="l9" class={{skinType}} src={{blankSquareUrl}}>
+
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+
+        <button>m</button>
+        <img id="m0" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="m1" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="m2" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="m3" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="m4" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="m5" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="m6" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="m7" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="m8" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="m9" class={{skinType}} src={{blankSquareUrl}}>
+
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        
+        <button>n</button>
+        <img id="n0" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="n1" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="n2" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="n3" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="n4" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="n5" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="n6" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="n7" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="n8" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="n9" class={{skinType}} src={{blankSquareUrl}}>
+
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        
+        <button>o</button>
+        <img id="o0" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="o1" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="o2" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="o3" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="o4" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="o5" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="o6" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="o7" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="o8" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="o9" class={{skinType}} src={{blankSquareUrl}}>
+
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        
+        <button>p</button>
+        <img id="p0" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="p1" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="p2" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="p3" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="p4" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="p5" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="p6" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="p7" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="p8" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="p9" class={{skinType}} src={{blankSquareUrl}}>
+
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        
+        <button>q</button>
+        <img id="q0" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="q1" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="q2" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="q3" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="q4" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="q5" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="q6" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="q7" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="q8" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="q9" class={{skinType}} src={{blankSquareUrl}}>
+
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        
+        <button>r</button>
+        <img id="r0" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="r1" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="r2" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="r3" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="r4" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="r5" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="r6" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="r7" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="r8" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="r9" class={{skinType}} src={{blankSquareUrl}}>
+
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        
+        <button>s</button>
+        <img id="s0" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="s1" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="s2" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="s3" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="s4" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="s5" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="s6" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="s7" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="s8" class={{skinType}} src={{blankSquareUrl}}>
+        <img id="s9" class={{skinType}} src={{blankSquareUrl}}>
+
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+        <img class="asdf" src={{clearSquareUrl}}>
+
+
+
+        <p id='skin' style="opacity: 0%;">{{skinType}}</p>
+
+
+
+
+
+
+    </div>
+    <div class = 'scoreboard'>
+        <div id = 'containerIntro'>
+            <h1>Score: </h1>
+            <p id = 'score'>0</p> 
+            <br>
+
+            <h1>Lines Cleared: </h1>
+            <p id = 'linesCleared'>0</p>
+            <br>
+
+            <h1>Level: </h1>
+            <p id = 'level'>0</p>
+            <br>
+        </div>
+    </div>
+
+    <script src="{{url_for('static', filename='script.js')}}"></script>
+</body>
+</html>

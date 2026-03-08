@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="{{url_for('static', filename='styleTutorial.css')}}">
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="font-size: 50px;"><i>Tetris</i></h1>
+    <h1>Skin Select</h1>
+    <div class="grid-container">
+
+        <a href='/deafult'>Deafult</a>
+
+        <a href='/ogtetris'>OG Tetris</a> 
+
+        <a href='/borderless'>Borderless</a> 
+
+        <img src="/static/skinSelect/deafult.PNG" onclick="location.href = '/deafult';">
+        <img src="/static/skinSelect/ogtetris.PNG" onclick="location.href = '/ogtetris';">
+        <img src="/static/skinSelect/borderless.PNG"onclick="location.href = '/borderless';" >
+    </div>
+</body>
+</html>

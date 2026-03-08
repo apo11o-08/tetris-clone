@@ -1,0 +1,51 @@
+0.1
+    created a board that responds to colour input in dictionary (p = pink sqaure)
+    created function to record user inputs (upArrow, spaceBar etc.)
+0.2
+    created function to input all piece data into the universal board
+    created function to move the active piece 1 pixel down every "frame" (call of function)
+        calls for new piece when meets another piece
+0.3 
+    created function to spawn pieces, 
+    created "lockedCoords" dictionary to allow for better location checking
+    ensured that new pieces could always be generated (freezing original defultPieces)
+    created a function to rotate a J piece counter-clockwise
+    all pieces now rotate fully
+0.4
+    created function to clear completed rows
+    created gameOver function
+    added game pausing
+    fixed issue where once a row was cleared, original lockedCoords would be impacted (like bottom level tRow)
+    added points, recording and levels
+    scoring system display
+    adding hard dropping
+
+1.0
+    Adding holding pieces
+    added grid for next pieces (to be finished)
+    Added skins & easier url accessing
+
+1.1
+    Added Flask Integration
+        Skins are now selected on a previous page, which sets all values for squares in-game
+        Tutorial page is now able to be created
+        Python Integration allows for sql Databasing to record highscores (TO BE ADDED)
+        Created Tutorial.html & Tetris.py
+        Cleaned and organised files, for easier access and navigation
+    Added view of future pieces: see the next two pieces to be used
+    Physical game of tetis is completed
+
+
+
+
+
+Languages used:
+
+    CSS
+    html
+    JavaScript
+    Python
+    Jinja2
+
+1775 Lines of Code
+
